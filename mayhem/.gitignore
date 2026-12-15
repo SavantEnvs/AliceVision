@@ -1,0 +1,2 @@
+# build tree of mayhem/build.sh (objects, fuzz binaries, test runner)
+/build/

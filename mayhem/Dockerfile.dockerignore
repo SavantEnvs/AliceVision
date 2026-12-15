@@ -1,0 +1,2 @@
+# Overrides upstream's allowlist .dockerignore for mayhem/Dockerfile (BuildKit reads
+# <Dockerfile>.dockerignore first): the commit image must hold the WHOLE checkout, .git included.

@@ -1,0 +1,11 @@
+project: savantenvs/AliceVision
+target: fuzz_dcp
+
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_dcp
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_dcp/testsuite
